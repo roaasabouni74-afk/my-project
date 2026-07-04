@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Shop</title>
+    <link rel="icon" href="لقطة شاشة 2026-07-04 150219.png">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+
+<body>
+
+        <header class="top-bar">
+            <div class="container">
+                <div class="contact-info">
+                    <span><i class="fa-solid fa-phone"></i> +379 871-8371</span>
+                    <span><i class="fa-solid fa-envelope"></i> rgarton@outlook.com</span>
+                </div>
+                
+                <div class="location-info">
+                    <span><i class="fa-solid fa-location-dot"></i> Fairground St. tallahassee, Fl 32303</span>
+                </div>
+    
+                <div class="auth-buttons">
+                    <a href="index5.html" class="login-btn">Login</a>
+                    <a href="index6.html" class="signup-btn">Sign Up</a>
+                </div>
+            </div>
+        </header>
+
+    
+        <header class="header">
+            <nav class="container nav-box">
+                <div class="logo"><i class="fa-solid fa-paw"></i> <strong>Pet Shop</strong></div>
+    
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index2.html">Shop</a></li>
+                    <li><a href="index3.html">About Us</a></li>
+                    <li><a href="index4.html">Contact Us</a></li>
+                </ul>
+    
+                <div class="nav-tools">
+                    <div class="search-bar">
+                        <input type="search" placeholder="Search Products...">
+                        <span><i class="fa-solid fa-search"></i></span>
+                    </div>
+    
+                    <div class="icons">
+                        <span><i class="fa-solid fa-heart"></i></span>
+                        <span><i class="fa-solid fa-shopping-cart"></i></span>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+    <section class="hero container">
+        <div class="hero-content">
+            <p class="sub-title">Pet Shop</p>
+            <h1>A pet store with <br> everything you need</h1>
+            <p class="description">sociis blandit et pellentesque aliquet at quisque
+            tortor lacinia <br> nullam. mattis aenean scelerisque dui libero. </p>
+            <a href="#" class="btn-shop">Shop Now</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=500&q=80" alt="Pet illustration">
+        </div>
+    </section>
+
+    <div class="categories-container">
+        <div class="categories-header">
+            <h2 class="categories-title">Browse by category</h2>
+            <div class="categories-nav">
+                <button class="nav-btn prev-btn">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button class="nav-btn next-btn">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="categories-grid">
+            <div class="category-card">
+                <div class="category-image-wrapper">
+                    <img src="https://images.pexels.com/photos/7210748/pexels-photo-7210748.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Accessories">
+                </div>
+                <div class="category-info">
+                    <div class="category-title-row">
+                        <h3>Accessories</h3>
+                        <i class="fa-solid fa-arrow-right arrow-icon"></i>
+                    </div>
+                    <p class="category-count">84 products</p>
+                </div>
+            </div>
+
+            <div class="category-card">
+                <div class="category-image-wrapper">
+                    <img src="https://loremflickr.com/400/300/dogfood" alt="Food">
+                </div>
+                <div class="category-info">
+                    <div class="category-title-row">
+                        <h3>Food</h3>
+                        <i class="fa-solid fa-arrow-right arrow-icon"></i>
+                    </div>
+                    <p class="category-count">64 products</p>
+                </div>
+            </div>
+
+            <div class="category-card">
+                <div class="category-image-wrapper">
+                    <img src="https://images.pexels.com/photos/5255236/pexels-photo-5255236.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Furniture">
+                </div>
+                <div class="category-info">
+                    <div class="category-title-row">
+                        <h3>Furniture</h3>
+                        <i class="fa-solid fa-arrow-right arrow-icon"></i>
+                    </div>
+                    <p class="category-count">22 products</p>
+                </div>
+            </div>
+
+            <div class="category-card">
+                <div class="category-image-wrapper">
+                    <img src="https://loremflickr.com/400/300/petcarrier" alt="Bags">
+                </div>
+                <div class="category-info">
+                    <div class="category-title-row">
+                        <h3>Bags</h3>
+                        <i class="fa-solid fa-arrow-right arrow-icon"></i>
+                    </div>
+                    <p class="category-count">16 products</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <section class="featured-products">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="products-grid" style="grid-template-columns: repeat(4, 1fr);">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://loremflickr.com/400/300/catbowl" alt="Cat Bowl">
+                    </div>
+                    <div class="product-info">
+                        <div class="info-top">
+                            <span class="product-name">Cat Bowl</span>
+                            <span class="heart-icon">♡</span>
+                        </div>
+                        <span class="price">$20.99</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://loremflickr.com/400/300/petfood" alt="Premium Food">
+                    </div>
+                    <div class="product-info">
+                        <div class="info-top">
+                            <span class="product-name">Premium Food</span>
+                            <span class="heart-icon">♡</span>
+                        </div>
+                        <span class="price">$49.99</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.pexels.com/photos/7210748/pexels-photo-7210748.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Dog Leash">
+                    </div>
+                    <div class="product-info">
+                        <div class="info-top">
+                            <span class="product-name">Dog Leash</span>
+                            <span class="heart-icon">♡</span>
+                        </div>
+                        <span class="price">$9.99</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.pexels.com/photos/5255236/pexels-photo-5255236.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Dog Bed">
+                    </div>
+                    <div class="product-info">
+                        <div class="info-top">
+                            <span class="product-name">Dog Bed</span>
+                            <span class="heart-icon">♡</span>
+                        </div>
+                        <span class="price">$49.99</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="promo-banner">
+            <div class="banner-content">
+                <div class="banner-image">
+                    <div class="orange-shape">
+                        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=300&q=80" alt="cats" style="border-radius: 50%; object-fit: cover; width: 200px; height: 200px;">
+                    </div>
+                </div>
+                <div class="banner-text">
+                    <span class="category-tag">Pet Shop</span>
+                    <h2>The Smartest way to shop for your pet</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Modi commodi quam neque sunt esse et totam iusto fuga quibusdam veritatis.</p>
+                    <button class="btn-learn">Learn More</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="products-section">
+            <h2 class="section-title">Best selling products</h2>
+            <div class="products-grid" style="grid-template-columns: repeat(4, 1fr);">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://loremflickr.com/400/300/petfood" alt="Premium Food">
+                    </div>
+                    <div class="product-info">
+                        <div class="info-top">
+                            <span class="product-name">Premium Food</span>
+                            <span class="heart-icon">♡</span>
+                        </div>
+                        <span class="price">$49.99</span>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://loremflickr.com/400/300/catbowl" alt="Cat Bowl">
+                    </div>
+                    <div class="product-info">
+                        <div class="info-top">
+                            <span class="product-name">Cat Bowl</span>
+                            <span class="heart-icon">♡</span>
+                        </div>
+                        <span class="price">$20.99</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.pexels.com/photos/7210748/pexels-photo-7210748.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Dog Leash">
+                    </div>
+                    <div class="product-info">
+                        <div class="info-top">
+                            <span class="product-name">Dog Leash</span>
+                            <span class="heart-icon">♡</span>
+                        </div>
+                        <span class="price">$9.99</span>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.pexels.com/photos/5255236/pexels-photo-5255236.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Dog Bed">
+                    </div>
+                    <div class="product-info">
+                        <div class="info-top">
+                            <span class="product-name">Dog Bed</span>
+                            <span class="heart-icon">♡</span>
+                        </div>
+                        <span class="price">$49.99</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="shop-by-pet">
+            <div class="section-header">
+                <h2 class="section-title" style="margin-bottom: 0;">Shop by pet</h2>
+                <div class="nav-arrows">
+                    <span class="arrow">&lt;</span>
+                    <span class="arrow">&gt;</span>
+                </div>
+            </div>
+
+            <div class="pet-categories">
+                <div class="pet-item active"><div class="circle"><img src="https://images.pexels.com/photos/104827/cat-pet-animal-domestic-104827.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Cat"></div><span>Cat</span></div>
+                <div class="pet-item"><div class="circle"><img src="https://images.pexels.com/photos/6532454/pexels-photo-6532454.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Hamster"></div><span>Hamster</span></div>
+                <div class="pet-item"><div class="circle"><img src="https://images.pexels.com/photos/1108099/pexels-photo-1108099.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Dog"></div><span>Dog</span></div>
+                <div class="pet-item"><div class="circle"><img src="https://images.pexels.com/photos/56733/pexels-photo-56733.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Parrot"></div><span>Parrot</span></div>
+                <div class="pet-item"><div class="circle"><img src="https://images.pexels.com/photos/326012/pexels-photo-326012.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Rabbit"></div><span>Rabbit</span></div>
+                <div class="pet-item"><div class="circle"><img src="https://images.pexels.com/photos/847393/pexels-photo-847393.jpeg?auto=compress&cs=tinysrgb&w=150" alt="Turtle"></div><span>Turtle</span></div>
+            </div>
+        </section>
+    </div>
+
+    <section class="news-section">
+        <h2 class="section-title">News & Blog</h2>
+        <div class="blog-container">
+            <div class="blog-card">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=400&q=80" alt="Dog News">
+                    <span class="badge">News</span>
+                </div>
+                <p class="date">24 May, 2024</p>
+                <h3 class="blog-title">How to take care of your new dog</h3>
+            </div>
+
+            <div class="blog-card">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=400&q=80" alt="Cat Food News">
+                    <span class="badge">News</span>
+                </div>
+                <p class="date">24 May, 2024</p>
+                <h3 class="blog-title">Best food brands for cats in 2024</h3>
+            </div>
+
+            <div class="blog-card">
+                <div class="image-wrapper">
+                    <img src="https://images.pexels.com/photos/1661179/pexels-photo-1661179.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Parrot Training">
+                    <span class="badge">News</span>
+                </div>
+                <p class="date">24 May, 2024</p>
+                <h3 class="blog-title">Tips for training your pet parrot</h3>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-info">
+                <div class="logo"><i class="fa-solid fa-paw"></i> Pet Shop</div>
+                <p>Sed viverra eget fames sit varius. Pellentesque mattis libero viverra dictumst ornaresed justo convallis vitae</p>
+                <div class="social-links">
+                    <p><i class="fab fa-facebook"></i></p>
+                    <p><i class="fab fa-instagram"></i></p>
+                    <p><i class="fab fa-x-twitter"></i></p>
+                    <p><i class="fab fa-youtube"></i></p>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Gift cards</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Useful Links</h4>
+                <ul>
+                    <li><a href="#">New products</a></li>
+                    <li><a href="#">Best sellers</a></li>
+                    <li><a href="#">Discount</a></li>
+                    <li><a href="#">F.A.Q</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Order tracking</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Store</h4>
+                <p>8592 Fairground St.<br>Tallahassee, FL 32303</p>
+                <p class="contact-info">+775 376-6348<br>rgarton@outlook.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© Copyright Pet Shop 2024. Design by Figma.guru</p>
+            <div class="payment-methods">
+                <i class="fab fa-cc-visa"></i>
+                <i class="fab fa-cc-amex"></i>
+                <i class="fab fa-mastercard"></i>
+                <i class="fab fa-cc-paypal"></i>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
